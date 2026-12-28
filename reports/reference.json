@@ -1,0 +1,15 @@
+{
+  "dtype": "float32",
+  "element_bytes": 4,
+  "formula": "examples * sequence_length * vocabulary_size * dtype_bytes",
+  "gib": 149.39541175961494,
+  "reference_bytes": 160412101920,
+  "scope": "prediction_storage_only",
+  "scope_note": "Estimates retained prediction storage only; not a total GPU/CPU memory guarantee.",
+  "shape": [
+    22162,
+    36,
+    50265
+  ],
+  "source": "Hugging Face forum Trainer evaluation OOM report: attempted float32 allocation with shape (22162, 36, 50265)"
+}

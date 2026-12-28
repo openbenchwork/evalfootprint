@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "evalfootprint"
+version = "0.1.0"
+description = "Predict evaluation prediction-memory retention in Hugging Face Trainer and generate verified metric-preserving reductions"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+authors = [{ name = "evalfootprint contributors" }]
+keywords = ["transformers", "trainer", "evaluation", "memory", "logits", "metrics"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+  "numpy==2.5.5",
+  "torch==2.9.1",
+  "transformers==5.10.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "accelerate==1.16.0",
+  "pytest>=8.3,<10",
+  "ruff>=0.8,<1",
+]
+
+[project.urls]
+Homepage = "https://github.com/openbenchwork/evalfootprint"
+Repository = "https://github.com/openbenchwork/evalfootprint"
+Issues = "https://github.com/openbenchwork/evalfootprint/issues"
+
+[project.scripts]
+evalfootprint = "evalfootprint.cli:main"
+
+[tool.uv]
+default-groups = []
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/evalfootprint"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".runtime", ".venv", "reports"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]

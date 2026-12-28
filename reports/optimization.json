@@ -1,0 +1,1247 @@
+{
+  "criterion": "S4",
+  "description": "reduce retained prediction storage by at least 95% in 40 predefined large-vocabulary scenarios",
+  "optimization": {
+    "cases": 40,
+    "cases_reduced_95pct": 40,
+    "errors": 0,
+    "max_baseline_bytes": 407854080,
+    "max_optimized_bytes": 13200,
+    "median_reduction": 0.9999382324218751,
+    "min_reduction": 0.9997612272917206
+  },
+  "rows": [
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        12544000
+      ],
+      "baseline_max_bytes": 12544000,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 7,
+      "id": "opt-00",
+      "lengths_sha256": "7f7c4702b750b48d9750f705c911d9928dc9c924409e552d2220551e57039b20",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.9999375,
+      "optimized_boundaries": [
+        784
+      ],
+      "optimized_max_bytes": 784,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        6030840,
+        12061680,
+        18092520,
+        24123360,
+        27138780
+      ],
+      "baseline_max_bytes": 27138780,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 18,
+      "id": "opt-01",
+      "lengths_sha256": "b2ed4d3dbb5d246912b0c6d88cdcc5e9c9d4c454774cc2180cc3e79017f6069c",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9997612272917206,
+      "optimized_boundaries": [
+        1440,
+        2880,
+        4320,
+        5760,
+        6480
+      ],
+      "optimized_max_bytes": 6480,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        62914560,
+        125829120,
+        169082880
+      ],
+      "baseline_max_bytes": 169082880,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 43,
+      "id": "opt-02",
+      "lengths_sha256": "467ad6c590519a733e46aa63805e100675c6f877b3be159d9a7e3ccce95a296a",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.999969482421875,
+      "optimized_boundaries": [
+        1920,
+        3840,
+        5160
+      ],
+      "optimized_max_bytes": 5160,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        46172160,
+        92344320,
+        100039680
+      ],
+      "baseline_max_bytes": 100039680,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 13,
+      "id": "opt-03",
+      "lengths_sha256": "769714dae9efff75bbf0cd36407cd51a0e332d2f5fca54174d3b0eb755fc2aa9",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999922030938124,
+      "optimized_boundaries": [
+        360,
+        720,
+        780
+      ],
+      "optimized_max_bytes": 780,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        13440000
+      ],
+      "baseline_max_bytes": 13440000,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 14,
+      "id": "opt-04",
+      "lengths_sha256": "6426f3fe5ed92145830bf86f6803c785d691f1f4c43fef12447f44f63274f5d6",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.999875,
+      "optimized_boundaries": [
+        1680
+      ],
+      "optimized_max_bytes": 1680,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        110565400
+      ],
+      "baseline_max_bytes": 110565400,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 38,
+      "id": "opt-05",
+      "lengths_sha256": "e8b2dbc5b635f4bc9adf595eb25418a94222bfecbf3c95b55f0dcc06cbfe1321",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9998806136458602,
+      "optimized_boundaries": [
+        13200
+      ],
+      "optimized_max_bytes": 13200,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        2621440,
+        8388608,
+        15728640,
+        20447232,
+        28311552,
+        29360128
+      ],
+      "baseline_max_bytes": 29360128,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 11,
+      "id": "opt-06",
+      "lengths_sha256": "4d0f5bd5903e13cb9e5fa1e0b40088744281d7821814bb393d1cd9eb01569cf7",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.999969482421875,
+      "optimized_boundaries": [
+        80,
+        256,
+        480,
+        624,
+        864,
+        896
+      ],
+      "optimized_max_bytes": 896,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        28729344,
+        55406592,
+        84135936,
+        91318272
+      ],
+      "baseline_max_bytes": 91318272,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 26,
+      "id": "opt-07",
+      "lengths_sha256": "fd57be604cd6e04a7936180b8f9cf50e71e2d77ff04689d0153d557eca2db4d8",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999844061876247,
+      "optimized_boundaries": [
+        448,
+        864,
+        1312,
+        1424
+      ],
+      "optimized_max_bytes": 1424,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        45056000,
+        46848000
+      ],
+      "baseline_max_bytes": 46848000,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 26,
+      "id": "opt-08",
+      "lengths_sha256": "e7963bb983404a792998c4e80583fc6635025c973e1b658bcc1882df143f4511",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.9999375,
+      "optimized_boundaries": [
+        2816,
+        2928
+      ],
+      "optimized_max_bytes": 2928,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        20102800,
+        21107940
+      ],
+      "baseline_max_bytes": 21107940,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 9,
+      "id": "opt-09",
+      "lengths_sha256": "c216c5acf6026c8e072b08eb687f50d64909197987de9ac7d8dbc3cdb52b2130",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9998806136458602,
+      "optimized_boundaries": [
+        2400,
+        2520
+      ],
+      "optimized_max_bytes": 2520,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        43253760
+      ],
+      "baseline_max_bytes": 43253760,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 22,
+      "id": "opt-10",
+      "lengths_sha256": "2940c8029a04abf0961cbc7a341d4c92d97809b4d22a0b2da3a2d1925f882cc2",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.99993896484375,
+      "optimized_boundaries": [
+        2640
+      ],
+      "optimized_max_bytes": 2640,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        61562880,
+        123125760,
+        184688640,
+        246251520,
+        307814400,
+        369377280,
+        407854080
+      ],
+      "baseline_max_bytes": 407854080,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 53,
+      "id": "opt-11",
+      "lengths_sha256": "f6c4582490774d2c38514f6174bf28011c729cc43c94cc76c1d117b806f57286",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999922030938124,
+      "optimized_boundaries": [
+        480,
+        960,
+        1440,
+        1920,
+        2400,
+        2880,
+        3180
+      ],
+      "optimized_max_bytes": 3180,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        5632000,
+        12544000
+      ],
+      "baseline_max_bytes": 12544000,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 7,
+      "id": "opt-12",
+      "lengths_sha256": "7f7c4702b750b48d9750f705c911d9928dc9c924409e552d2220551e57039b20",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.9999375,
+      "optimized_boundaries": [
+        352,
+        784
+      ],
+      "optimized_max_bytes": 784,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        18092520,
+        27138780
+      ],
+      "baseline_max_bytes": 27138780,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 18,
+      "id": "opt-13",
+      "lengths_sha256": "b2ed4d3dbb5d246912b0c6d88cdcc5e9c9d4c454774cc2180cc3e79017f6069c",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9997612272917206,
+      "optimized_boundaries": [
+        4320,
+        6480
+      ],
+      "optimized_max_bytes": 6480,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        125829120,
+        161218560
+      ],
+      "baseline_max_bytes": 161218560,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 41,
+      "id": "opt-14",
+      "lengths_sha256": "b404fe8f09b4d2113118f878cd38963164bdc9d0b4583a59707bb8c055f9c813",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.999969482421875,
+      "optimized_boundaries": [
+        3840,
+        4920
+      ],
+      "optimized_max_bytes": 4920,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        75414528
+      ],
+      "baseline_max_bytes": 75414528,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 13,
+      "id": "opt-15",
+      "lengths_sha256": "769714dae9efff75bbf0cd36407cd51a0e332d2f5fca54174d3b0eb755fc2aa9",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999922030938124,
+      "optimized_boundaries": [
+        588
+      ],
+      "optimized_max_bytes": 588,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        2816000,
+        6400000,
+        10240000,
+        11904000
+      ],
+      "baseline_max_bytes": 11904000,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 14,
+      "id": "opt-16",
+      "lengths_sha256": "6426f3fe5ed92145830bf86f6803c785d691f1f4c43fef12447f44f63274f5d6",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.999875,
+      "optimized_boundaries": [
+        352,
+        800,
+        1280,
+        1488
+      ],
+      "optimized_max_bytes": 1488,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        46638496,
+        94885216,
+        105338672
+      ],
+      "baseline_max_bytes": 105338672,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 36,
+      "id": "opt-17",
+      "lengths_sha256": "70cb2c2056aea277d23e9f5469e1d3567cb03a1a3e668315e6ff0890672d5df8",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9998806136458602,
+      "optimized_boundaries": [
+        5568,
+        11328,
+        12576
+      ],
+      "optimized_max_bytes": 12576,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        15728640,
+        29360128
+      ],
+      "baseline_max_bytes": 29360128,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 11,
+      "id": "opt-18",
+      "lengths_sha256": "4d0f5bd5903e13cb9e5fa1e0b40088744281d7821814bb393d1cd9eb01569cf7",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.999969482421875,
+      "optimized_boundaries": [
+        480,
+        896
+      ],
+      "optimized_max_bytes": 896,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        55406592,
+        91318272
+      ],
+      "baseline_max_bytes": 91318272,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 26,
+      "id": "opt-19",
+      "lengths_sha256": "fd57be604cd6e04a7936180b8f9cf50e71e2d77ff04689d0153d557eca2db4d8",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999844061876247,
+      "optimized_boundaries": [
+        864,
+        1424
+      ],
+      "optimized_max_bytes": 1424,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        59520000
+      ],
+      "baseline_max_bytes": 59520000,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 31,
+      "id": "opt-20",
+      "lengths_sha256": "17fb164dae0ac9ff231edfbe97f10f21ffff69d2d15fb515657e60cd0fa18aed",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.9999375,
+      "optimized_boundaries": [
+        3720
+      ],
+      "optimized_max_bytes": 3720,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        4824672,
+        12061680,
+        18092520,
+        24123360,
+        27138780
+      ],
+      "baseline_max_bytes": 27138780,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 9,
+      "id": "opt-21",
+      "lengths_sha256": "c216c5acf6026c8e072b08eb687f50d64909197987de9ac7d8dbc3cdb52b2130",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9998806136458602,
+      "optimized_boundaries": [
+        576,
+        1440,
+        2160,
+        2880,
+        3240
+      ],
+      "optimized_max_bytes": 3240,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        14680064,
+        31457280,
+        43253760
+      ],
+      "baseline_max_bytes": 43253760,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 22,
+      "id": "opt-22",
+      "lengths_sha256": "2940c8029a04abf0961cbc7a341d4c92d97809b4d22a0b2da3a2d1925f882cc2",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.99993896484375,
+      "optimized_boundaries": [
+        896,
+        1920,
+        2640
+      ],
+      "optimized_max_bytes": 2640,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        184688640,
+        369377280,
+        392463360
+      ],
+      "baseline_max_bytes": 392463360,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 51,
+      "id": "opt-23",
+      "lengths_sha256": "965f4973f28b99a4f6e660627384b05935b057b2af7f442e0359802d86812da8",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999922030938124,
+      "optimized_boundaries": [
+        1440,
+        2880,
+        3060
+      ],
+      "optimized_max_bytes": 3060,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        12544000
+      ],
+      "baseline_max_bytes": 12544000,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 7,
+      "id": "opt-24",
+      "lengths_sha256": "7f7c4702b750b48d9750f705c911d9928dc9c924409e552d2220551e57039b20",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.9999375,
+      "optimized_boundaries": [
+        784
+      ],
+      "optimized_max_bytes": 784,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        24726444
+      ],
+      "baseline_max_bytes": 24726444,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 18,
+      "id": "opt-25",
+      "lengths_sha256": "b2ed4d3dbb5d246912b0c6d88cdcc5e9c9d4c454774cc2180cc3e79017f6069c",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9997612272917206,
+      "optimized_boundaries": [
+        5904
+      ],
+      "optimized_max_bytes": 5904,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        29360128,
+        60817408,
+        92274688,
+        119537664,
+        150994944,
+        171442176
+      ],
+      "baseline_max_bytes": 171442176,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 46,
+      "id": "opt-26",
+      "lengths_sha256": "ccf5bb6c5af6fd679c8a6324899fea3e3b7e6d468a1aa0b9bcf457c1bf0c810b",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.999969482421875,
+      "optimized_boundaries": [
+        896,
+        1856,
+        2816,
+        3648,
+        4608,
+        5232
+      ],
+      "optimized_max_bytes": 5232,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        27703296,
+        51302400,
+        73875456,
+        75414528
+      ],
+      "baseline_max_bytes": 75414528,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 13,
+      "id": "opt-27",
+      "lengths_sha256": "769714dae9efff75bbf0cd36407cd51a0e332d2f5fca54174d3b0eb755fc2aa9",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999922030938124,
+      "optimized_boundaries": [
+        216,
+        400,
+        576,
+        588
+      ],
+      "optimized_max_bytes": 588,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        10240000,
+        11904000
+      ],
+      "baseline_max_bytes": 11904000,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 14,
+      "id": "opt-28",
+      "lengths_sha256": "6426f3fe5ed92145830bf86f6803c785d691f1f4c43fef12447f44f63274f5d6",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.999875,
+      "optimized_boundaries": [
+        1280,
+        1488
+      ],
+      "optimized_max_bytes": 1488,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        94885216,
+        98905776
+      ],
+      "baseline_max_bytes": 98905776,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 34,
+      "id": "opt-29",
+      "lengths_sha256": "f85a4bb241ce60a3116274c2527f82ff346b4839b937f548034313d8fd53da6f",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9998806136458602,
+      "optimized_boundaries": [
+        11328,
+        11808
+      ],
+      "optimized_max_bytes": 11808,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        43253760
+      ],
+      "baseline_max_bytes": 43253760,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 11,
+      "id": "opt-30",
+      "lengths_sha256": "4d0f5bd5903e13cb9e5fa1e0b40088744281d7821814bb393d1cd9eb01569cf7",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.999969482421875,
+      "optimized_boundaries": [
+        1320
+      ],
+      "optimized_max_bytes": 1320,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        15390720,
+        30781440,
+        46172160,
+        61562880,
+        76953600,
+        92344320,
+        100039680
+      ],
+      "baseline_max_bytes": 100039680,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 26,
+      "id": "opt-31",
+      "lengths_sha256": "fd57be604cd6e04a7936180b8f9cf50e71e2d77ff04689d0153d557eca2db4d8",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999844061876247,
+      "optimized_boundaries": [
+        240,
+        480,
+        720,
+        960,
+        1200,
+        1440,
+        1560
+      ],
+      "optimized_max_bytes": 1560,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        30720000,
+        55680000
+      ],
+      "baseline_max_bytes": 55680000,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 29,
+      "id": "opt-32",
+      "lengths_sha256": "4a8eccc6f0dff73988a4ae9ce61e68d6d3f3e9bda01ad2eef8f273bc7dfa464f",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.9999375,
+      "optimized_boundaries": [
+        1920,
+        3480
+      ],
+      "optimized_max_bytes": 3480,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        18092520,
+        27138780
+      ],
+      "baseline_max_bytes": 27138780,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 9,
+      "id": "opt-33",
+      "lengths_sha256": "c216c5acf6026c8e072b08eb687f50d64909197987de9ac7d8dbc3cdb52b2130",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9998806136458602,
+      "optimized_boundaries": [
+        2160,
+        3240
+      ],
+      "optimized_max_bytes": 3240,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        31457280,
+        43253760
+      ],
+      "baseline_max_bytes": 43253760,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": true,
+      "examples": 22,
+      "id": "opt-34",
+      "lengths_sha256": "2940c8029a04abf0961cbc7a341d4c92d97809b4d22a0b2da3a2d1925f882cc2",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.99993896484375,
+      "optimized_boundaries": [
+        1920,
+        2640
+      ],
+      "optimized_max_bytes": 2640,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": null,
+      "baseline_boundaries": [
+        367838208
+      ],
+      "baseline_max_bytes": 367838208,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 49,
+      "id": "opt-35",
+      "lengths_sha256": "7eb9d7aa68ebb56dde889f28d79fd0895029db04ff3187a374c8691da2e08958",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999922030938124,
+      "optimized_boundaries": [
+        2868
+      ],
+      "optimized_max_bytes": 2868,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 1,
+      "baseline_boundaries": [
+        1280000,
+        4096000,
+        7680000,
+        8448000
+      ],
+      "baseline_max_bytes": 8448000,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 7,
+      "id": "opt-36",
+      "lengths_sha256": "7f7c4702b750b48d9750f705c911d9928dc9c924409e552d2220551e57039b20",
+      "metric": {
+        "name": "top1_accuracy"
+      },
+      "metric_name": "top1_accuracy",
+      "min_reduction": 0.9999375,
+      "optimized_boundaries": [
+        80,
+        256,
+        480,
+        528
+      ],
+      "optimized_max_bytes": 528,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 32000
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 2,
+      "baseline_boundaries": [
+        11257568,
+        21711024,
+        24726444
+      ],
+      "baseline_max_bytes": 24726444,
+      "batch_size": 4,
+      "dtype": "float16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 18,
+      "id": "opt-37",
+      "lengths_sha256": "b2ed4d3dbb5d246912b0c6d88cdcc5e9c9d4c454774cc2180cc3e79017f6069c",
+      "metric": {
+        "k": 3,
+        "name": "topk_accuracy"
+      },
+      "metric_name": "topk_accuracy",
+      "min_reduction": 0.9997612272917206,
+      "optimized_boundaries": [
+        2688,
+        5184,
+        5904
+      ],
+      "optimized_max_bytes": 5904,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 50257
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 3,
+      "baseline_boundaries": [
+        92274688,
+        164626432
+      ],
+      "baseline_max_bytes": 164626432,
+      "batch_size": 8,
+      "dtype": "bfloat16",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 44,
+      "id": "opt-38",
+      "lengths_sha256": "8082454b5169c3ccff113992e4bbde1af40473d69dc1ca3d161dc01311dd657a",
+      "metric": {
+        "name": "token_accuracy"
+      },
+      "metric_name": "token_accuracy",
+      "min_reduction": 0.999969482421875,
+      "optimized_boundaries": [
+        2816,
+        5024
+      ],
+      "optimized_max_bytes": 5024,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 65536
+    },
+    {
+      "abstain": false,
+      "accumulation_steps": 4,
+      "baseline_boundaries": [
+        51302400,
+        75414528
+      ],
+      "baseline_max_bytes": 75414528,
+      "batch_size": 2,
+      "dtype": "float32",
+      "error": null,
+      "eval_do_concat_batches": false,
+      "examples": 13,
+      "id": "opt-39",
+      "lengths_sha256": "769714dae9efff75bbf0cd36407cd51a0e332d2f5fca54174d3b0eb755fc2aa9",
+      "metric": {
+        "name": "token_nll"
+      },
+      "metric_name": "token_nll",
+      "min_reduction": 0.9999922030938124,
+      "optimized_boundaries": [
+        400,
+        588
+      ],
+      "optimized_max_bytes": 588,
+      "reduced_95": true,
+      "supported": true,
+      "vocab_size": 128256
+    }
+  ],
+  "scope": "prediction_storage_only",
+  "scope_note": "This plan estimates retained prediction storage only. It does not guarantee total GPU or CPU memory safety; model weights, activations, gradients, optimizer state and temporary allocations are outside scope.",
+  "threshold": {
+    "cases": 40,
+    "cases_reduced_95pct": 40
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Reproduce the published (22162,36,50265) float32 allocation exactly",
+      "id": "S1",
+      "observed": {
+        "reference": {
+          "computed_bytes": 160412101920,
+          "dtype": "float32",
+          "reference_bytes": 160412101920,
+          "scope": "prediction_storage_only",
+          "shape": [
+            22162,
+            36,
+            50265
+          ]
+        }
+      },
+      "passed": true,
+      "threshold": "reference_bytes == 160412101920"
+    },
+    {
+      "description": "Match retained prediction bytes at every observed accumulation boundary across 160 small real-container executions",
+      "id": "S2",
+      "observed": {
+        "retention": {
+          "boundary_mismatches": 0,
+          "cases": 160,
+          "errors": 0,
+          "reported": {
+            "boundary_mismatches": 0,
+            "cases": 160
+          },
+          "total_boundaries": 349
+        }
+      },
+      "passed": true,
+      "threshold": "retention.boundary_mismatches == 0 and retention.cases == 160"
+    },
+    {
+      "description": "Verify all four supported reductions across 120 seeded metric cases, including padding and incomplete final batches",
+      "id": "S3",
+      "observed": {
+        "metrics": {
+          "cases": 120,
+          "coverage_ok": true,
+          "errors": 0,
+          "failed": 0,
+          "max_abs_error": 6.001756247542289e-08,
+          "metric_counts": {
+            "token_accuracy": 30,
+            "token_nll": 30,
+            "top1_accuracy": 30,
+            "topk_accuracy": 30
+          },
+          "reported": {
+            "cases": 120,
+            "failed": 0,
+            "max_abs_error": 6.001756247542289e-08
+          },
+          "tolerance": 1e-06
+        }
+      },
+      "passed": true,
+      "threshold": "metrics.max_abs_error <= 0.000001 and metrics.failed == 0"
+    },
+    {
+      "description": "Reduce retained prediction storage by at least 95% in 40 predefined large-vocabulary scenarios",
+      "id": "S4",
+      "observed": {
+        "optimization": {
+          "cases": 40,
+          "cases_reduced_95pct": 40,
+          "errors": 0,
+          "max_reduction": 0.9999922030938124,
+          "min_reduction": 0.9997612272917206,
+          "reported": {
+            "cases": 40,
+            "cases_reduced_95pct": 40
+          }
+        }
+      },
+      "passed": true,
+      "threshold": "optimization.cases_reduced_95pct == 40"
+    },
+    {
+      "description": "Abstain on 30 unsupported arbitrary metric implementations",
+      "id": "S5",
+      "observed": {
+        "unsupported": {
+          "abstained": 30,
+          "cases": 30,
+          "reported": {
+            "cases": 30,
+            "unsafe_recommendations": 0
+          },
+          "unsafe_recommendations": 0
+        }
+      },
+      "passed": true,
+      "threshold": "unsupported.unsafe_recommendations == 0"
+    }
+  ],
+  "evidence_sha256": {
+    "metrics.json": "b5f7d754db6fe800973b1bd45e29e3c2e0388e4ed2688184c73bb3da2b54b63b",
+    "optimization.json": "51b2b1dd0607d2feee43dd2eabba763181dcf4e945f0fa4fa16861b389e007f7",
+    "reference.json": "ff351472bc70c822c1a66a072c452284c9301cb607fa12f79a02470a5feec9aa",
+    "retention.json": "21669133c5a985e7898f788e4f5174cef5e39e92c48c73797fef9a0cc3955e16",
+    "unsupported.json": "60aa864c93501b7c6a497639a32d657bf9f3b165939ac041d99e5608c5035af8"
+  },
+  "gate_passed": true,
+  "gate_source": "GATE.md (pre-registered, copied from proposals/batch-11-codex.md)",
+  "kill_criteria": [
+    {
+      "description": "any supported optimization changes the metric beyond tolerance",
+      "id": "K1",
+      "observed": {
+        "metrics": {
+          "failed": 0,
+          "max_abs_error": 6.001756247542289e-08,
+          "tolerance": 1e-06
+        }
+      },
+      "triggered": false
+    },
+    {
+      "description": "any reference execution has an incorrect byte count or retention mismatch",
+      "id": "K2",
+      "observed": {
+        "reference": {
+          "expected_bytes": 160412101920,
+          "reference_bytes": 160412101920
+        },
+        "retention": {
+          "boundary_mismatches": 0,
+          "errors": 0
+        }
+      },
+      "triggered": false
+    },
+    {
+      "description": "reports beyond prediction storage or fail scope == prediction_storage_only",
+      "id": "K3",
+      "observed": {
+        "scope": {
+          "expected": "prediction_storage_only",
+          "reports_checked": 5,
+          "wrong_scope": []
+        }
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "result_sha256": "a9a2844ffc4f5fcc359bdaf85e69b20a499905f6421a826b438a61b4afada82c",
+  "schema": "evalfootprint.gate/v1",
+  "scope": "prediction_storage_only",
+  "scope_note": "This plan estimates retained prediction storage only. It does not guarantee total GPU or CPU memory safety; model weights, activations, gradients, optimizer state and temporary allocations are outside scope."
+}

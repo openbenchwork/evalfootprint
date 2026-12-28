@@ -1,0 +1,33 @@
+{
+  "schema": "evalfootprint.gate.lock/v1",
+  "scope": "prediction_storage_only",
+  "reference": {
+    "shape": [22162, 36, 50265],
+    "dtype": "float32",
+    "bytes": 160412101920
+  },
+  "thresholds": {
+    "reference_bytes": 160412101920,
+    "retention_cases": 160,
+    "metric_cases": 120,
+    "optimization_cases": 40,
+    "unsupported_cases": 30,
+    "metric_tolerance": 0.000001,
+    "reduction_threshold": 0.95
+  },
+  "seeds": {
+    "retention": "500000 + idx*41 + 7 (idx 0..159)",
+    "metrics": "700000 + metric_idx*10000 + case_idx*37 (4 x 30)",
+    "optimization": "400000 + idx*31 + 7 (idx 0..39)"
+  },
+  "counts": {
+    "retention_cases": 160,
+    "metric_cases_per_metric": 30,
+    "optimization_cases": 40,
+    "unsupported_cases": 30
+  },
+  "resource_limits": {
+    "peak_memory_gb": 4,
+    "gate_seconds": 3600
+  }
+}
