@@ -24,7 +24,7 @@ Initial public release.
   `scope="prediction_storage_only"`.
 - Pre-registered gate evidence: S1 exact reference bytes; S2 160/160 real
   container cases, 349 boundaries, 0 mismatches; S3 120/120 metric cases, max
-  absolute error 6.002e-8, 0 failed; S4 40/40 large-vocab scenarios reduced
+  absolute error 6.0e-8, 0 failed; S4 40/40 large-vocab scenarios reduced
   ≥95% (min 0.999761, median 0.999938); S5 30/30 unsupported metrics abstained,
   0 unsafe; K1–K3 clear.
 - 28 tests including real EvalLoopContainer and real parameterless

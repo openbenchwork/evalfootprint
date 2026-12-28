@@ -47,7 +47,7 @@
           "coverage_ok": true,
           "errors": 0,
           "failed": 0,
-          "max_abs_error": 6.001756247542289e-08,
+          "max_abs_error": 6e-08,
           "metric_counts": {
             "token_accuracy": 30,
             "token_nll": 30,
@@ -57,7 +57,7 @@
           "reported": {
             "cases": 120,
             "failed": 0,
-            "max_abs_error": 6.001756247542289e-08
+            "max_abs_error": 6e-08
           },
           "tolerance": 1e-06
         }
@@ -103,7 +103,7 @@
     }
   ],
   "evidence_sha256": {
-    "metrics.json": "b5f7d754db6fe800973b1bd45e29e3c2e0388e4ed2688184c73bb3da2b54b63b",
+    "metrics.json": "7d1cfd0d42d2c08cb2cd60f3ce0a36a51806920254a2b73373498e3be737cdfd",
     "optimization.json": "51b2b1dd0607d2feee43dd2eabba763181dcf4e945f0fa4fa16861b389e007f7",
     "reference.json": "ff351472bc70c822c1a66a072c452284c9301cb607fa12f79a02470a5feec9aa",
     "retention.json": "21669133c5a985e7898f788e4f5174cef5e39e92c48c73797fef9a0cc3955e16",
@@ -118,7 +118,7 @@
       "observed": {
         "metrics": {
           "failed": 0,
-          "max_abs_error": 6.001756247542289e-08,
+          "max_abs_error": 6e-08,
           "tolerance": 1e-06
         }
       },
@@ -153,7 +153,7 @@
     }
   ],
   "kill_triggered": false,
-  "result_sha256": "a9a2844ffc4f5fcc359bdaf85e69b20a499905f6421a826b438a61b4afada82c",
+  "result_sha256": "3090f43505922520385383357a7b9aaac2d508b7db4334bd8cfa5b663ca9bfc0",
   "schema": "evalfootprint.gate/v1",
   "scope": "prediction_storage_only",
   "scope_note": "This plan estimates retained prediction storage only. It does not guarantee total GPU or CPU memory safety; model weights, activations, gradients, optimizer state and temporary allocations are outside scope."

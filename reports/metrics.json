@@ -4,17 +4,17 @@
   "metrics": {
     "cases": 120,
     "failed": 0,
-    "max_abs_error": 6.001756247542289e-08,
+    "max_abs_error": 6e-08,
     "per_metric": {
       "token_accuracy": {
         "cases": 30,
         "failed": 0,
-        "max_abs_error": 1.3877787807814457e-17
+        "max_abs_error": 0.0
       },
       "token_nll": {
         "cases": 30,
         "failed": 0,
-        "max_abs_error": 6.001756247542289e-08
+        "max_abs_error": 6e-08
       },
       "top1_accuracy": {
         "cases": 30,
@@ -34,7 +34,7 @@
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.08333333333333333,
+      "compact_value": 0.083333333,
       "error": null,
       "examples": 4,
       "id": "met-0-00",
@@ -44,20 +44,20 @@
       "metric": "top1_accuracy",
       "num_batches": 2,
       "passed": true,
-      "reference_value": 0.08333333333333333,
+      "reference_value": 0.083333333,
       "seed": 700000,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.08333333333333333,
+      "streaming_value": 0.083333333,
       "vocab_size": 23
     },
     {
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.03225806451612903,
+      "compact_value": 0.032258065,
       "error": null,
       "examples": 11,
       "id": "met-0-01",
@@ -67,20 +67,20 @@
       "metric": "top1_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.03225806451612903,
+      "reference_value": 0.032258065,
       "seed": 700037,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.03225806451612903,
+      "streaming_value": 0.032258065,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.01818181818181818,
+      "compact_value": 0.018181818,
       "error": null,
       "examples": 19,
       "id": "met-0-02",
@@ -90,20 +90,20 @@
       "metric": "top1_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.01818181818181818,
+      "reference_value": 0.018181818,
       "seed": 700074,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.01818181818181818,
+      "streaming_value": 0.018181818,
       "vocab_size": 67
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.010416666666666666,
+      "compact_value": 0.010416667,
       "error": null,
       "examples": 26,
       "id": "met-0-03",
@@ -113,13 +113,13 @@
       "metric": "top1_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.010416666666666666,
+      "reference_value": 0.010416667,
       "seed": 700111,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.010416666666666666,
+      "streaming_value": 0.010416667,
       "vocab_size": 101
     },
     {
@@ -218,7 +218,7 @@
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.09523809523809523,
+      "compact_value": 0.095238095,
       "error": null,
       "examples": 7,
       "id": "met-0-08",
@@ -228,13 +228,13 @@
       "metric": "top1_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.09523809523809523,
+      "reference_value": 0.095238095,
       "seed": 700296,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.09523809523809523,
+      "streaming_value": 0.095238095,
       "vocab_size": 101
     },
     {
@@ -264,7 +264,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.02702702702702703,
+      "compact_value": 0.027027027,
       "error": null,
       "examples": 16,
       "id": "met-0-10",
@@ -274,20 +274,20 @@
       "metric": "top1_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.02702702702702703,
+      "reference_value": 0.027027027,
       "seed": 700370,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.02702702702702703,
+      "streaming_value": 0.027027027,
       "vocab_size": 23
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.046153846153846156,
+      "compact_value": 0.046153846,
       "error": null,
       "examples": 28,
       "id": "met-0-11",
@@ -297,20 +297,20 @@
       "metric": "top1_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.046153846153846156,
+      "reference_value": 0.046153846,
       "seed": 700407,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.046153846153846156,
+      "streaming_value": 0.046153846,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.05555555555555555,
+      "compact_value": 0.055555556,
       "error": null,
       "examples": 5,
       "id": "met-0-12",
@@ -320,13 +320,13 @@
       "metric": "top1_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.05555555555555555,
+      "reference_value": 0.055555556,
       "seed": 700444,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.05555555555555555,
+      "streaming_value": 0.055555556,
       "vocab_size": 67
     },
     {
@@ -379,7 +379,7 @@
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.04838709677419355,
+      "compact_value": 0.048387097,
       "error": null,
       "examples": 25,
       "id": "met-0-15",
@@ -389,13 +389,13 @@
       "metric": "top1_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.04838709677419355,
+      "reference_value": 0.048387097,
       "seed": 700555,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.04838709677419355,
+      "streaming_value": 0.048387097,
       "vocab_size": 23
     },
     {
@@ -494,7 +494,7 @@
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.047619047619047616,
+      "compact_value": 0.047619048,
       "error": null,
       "examples": 4,
       "id": "met-0-20",
@@ -504,13 +504,13 @@
       "metric": "top1_accuracy",
       "num_batches": 2,
       "passed": true,
-      "reference_value": 0.047619047619047616,
+      "reference_value": 0.047619048,
       "seed": 700740,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.047619047619047616,
+      "streaming_value": 0.047619048,
       "vocab_size": 23
     },
     {
@@ -540,7 +540,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.017241379310344827,
+      "compact_value": 0.017241379,
       "error": null,
       "examples": 18,
       "id": "met-0-22",
@@ -550,13 +550,13 @@
       "metric": "top1_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.017241379310344827,
+      "reference_value": 0.017241379,
       "seed": 700814,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.017241379310344827,
+      "streaming_value": 0.017241379,
       "vocab_size": 67
     },
     {
@@ -609,7 +609,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.0967741935483871,
+      "compact_value": 0.096774194,
       "error": null,
       "examples": 9,
       "id": "met-0-25",
@@ -619,20 +619,20 @@
       "metric": "top1_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.0967741935483871,
+      "reference_value": 0.096774194,
       "seed": 700925,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.0967741935483871,
+      "streaming_value": 0.096774194,
       "vocab_size": 23
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.012658227848101266,
+      "compact_value": 0.012658228,
       "error": null,
       "examples": 19,
       "id": "met-0-26",
@@ -642,20 +642,20 @@
       "metric": "top1_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.012658227848101266,
+      "reference_value": 0.012658228,
       "seed": 700962,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.012658227848101266,
+      "streaming_value": 0.012658228,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.016129032258064516,
+      "compact_value": 0.016129032,
       "error": null,
       "examples": 26,
       "id": "met-0-27",
@@ -665,20 +665,20 @@
       "metric": "top1_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.016129032258064516,
+      "reference_value": 0.016129032,
       "seed": 700999,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.016129032258064516,
+      "streaming_value": 0.016129032,
       "vocab_size": 67
     },
     {
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.05555555555555555,
+      "compact_value": 0.055555556,
       "error": null,
       "examples": 6,
       "id": "met-0-28",
@@ -688,13 +688,13 @@
       "metric": "top1_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.05555555555555555,
+      "reference_value": 0.055555556,
       "seed": 701036,
       "spec": {
         "name": "top1_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.05555555555555555,
+      "streaming_value": 0.055555556,
       "vocab_size": 101
     },
     {
@@ -748,7 +748,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.11764705882352941,
+      "compact_value": 0.117647059,
       "error": null,
       "examples": 11,
       "id": "met-1-01",
@@ -758,21 +758,21 @@
       "metric": "topk_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.11764705882352941,
+      "reference_value": 0.117647059,
       "seed": 710037,
       "spec": {
         "k": 3,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.11764705882352941,
+      "streaming_value": 0.117647059,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.06349206349206349,
+      "compact_value": 0.063492063,
       "error": null,
       "examples": 19,
       "id": "met-1-02",
@@ -782,14 +782,14 @@
       "metric": "topk_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.06349206349206349,
+      "reference_value": 0.063492063,
       "seed": 710074,
       "spec": {
         "k": 4,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.06349206349206349,
+      "streaming_value": 0.063492063,
       "vocab_size": 67
     },
     {
@@ -820,7 +820,7 @@
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.03333333333333333,
+      "compact_value": 0.033333333,
       "error": null,
       "examples": 6,
       "id": "met-1-04",
@@ -830,14 +830,14 @@
       "metric": "topk_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.03333333333333333,
+      "reference_value": 0.033333333,
       "seed": 710148,
       "spec": {
         "k": 2,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.03333333333333333,
+      "streaming_value": 0.033333333,
       "vocab_size": 251
     },
     {
@@ -868,7 +868,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.1590909090909091,
+      "compact_value": 0.159090909,
       "error": null,
       "examples": 17,
       "id": "met-1-06",
@@ -878,21 +878,21 @@
       "metric": "topk_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.1590909090909091,
+      "reference_value": 0.159090909,
       "seed": 710222,
       "spec": {
         "k": 4,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.1590909090909091,
+      "streaming_value": 0.159090909,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.08108108108108109,
+      "compact_value": 0.081081081,
       "error": null,
       "examples": 27,
       "id": "met-1-07",
@@ -902,14 +902,14 @@
       "metric": "topk_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.08108108108108109,
+      "reference_value": 0.081081081,
       "seed": 710259,
       "spec": {
         "k": 5,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.08108108108108109,
+      "streaming_value": 0.081081081,
       "vocab_size": 67
     },
     {
@@ -940,7 +940,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.029411764705882353,
+      "compact_value": 0.029411765,
       "error": null,
       "examples": 10,
       "id": "met-1-09",
@@ -950,21 +950,21 @@
       "metric": "topk_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.029411764705882353,
+      "reference_value": 0.029411765,
       "seed": 710333,
       "spec": {
         "k": 3,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.029411764705882353,
+      "streaming_value": 0.029411765,
       "vocab_size": 251
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.14583333333333334,
+      "compact_value": 0.145833333,
       "error": null,
       "examples": 16,
       "id": "met-1-10",
@@ -974,21 +974,21 @@
       "metric": "topk_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.14583333333333334,
+      "reference_value": 0.145833333,
       "seed": 710370,
       "spec": {
         "k": 4,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.14583333333333334,
+      "streaming_value": 0.145833333,
       "vocab_size": 23
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.14960629921259844,
+      "compact_value": 0.149606299,
       "error": null,
       "examples": 28,
       "id": "met-1-11",
@@ -998,14 +998,14 @@
       "metric": "topk_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.14960629921259844,
+      "reference_value": 0.149606299,
       "seed": 710407,
       "spec": {
         "k": 5,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.14960629921259844,
+      "streaming_value": 0.149606299,
       "vocab_size": 37
     },
     {
@@ -1036,7 +1036,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.034482758620689655,
+      "compact_value": 0.034482759,
       "error": null,
       "examples": 11,
       "id": "met-1-13",
@@ -1046,21 +1046,21 @@
       "metric": "topk_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.034482758620689655,
+      "reference_value": 0.034482759,
       "seed": 710481,
       "spec": {
         "k": 3,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.034482758620689655,
+      "streaming_value": 0.034482759,
       "vocab_size": 101
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.04081632653061224,
+      "compact_value": 0.040816327,
       "error": null,
       "examples": 19,
       "id": "met-1-14",
@@ -1070,21 +1070,21 @@
       "metric": "topk_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.04081632653061224,
+      "reference_value": 0.040816327,
       "seed": 710518,
       "spec": {
         "k": 4,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.04081632653061224,
+      "streaming_value": 0.040816327,
       "vocab_size": 251
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.24675324675324675,
+      "compact_value": 0.246753247,
       "error": null,
       "examples": 25,
       "id": "met-1-15",
@@ -1094,21 +1094,21 @@
       "metric": "topk_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.24675324675324675,
+      "reference_value": 0.246753247,
       "seed": 710555,
       "spec": {
         "k": 5,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.24675324675324675,
+      "streaming_value": 0.246753247,
       "vocab_size": 23
     },
     {
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.11764705882352941,
+      "compact_value": 0.117647059,
       "error": null,
       "examples": 6,
       "id": "met-1-16",
@@ -1118,14 +1118,14 @@
       "metric": "topk_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.11764705882352941,
+      "reference_value": 0.117647059,
       "seed": 710592,
       "spec": {
         "k": 2,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.11764705882352941,
+      "streaming_value": 0.117647059,
       "vocab_size": 37
     },
     {
@@ -1156,7 +1156,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.011904761904761904,
+      "compact_value": 0.011904762,
       "error": null,
       "examples": 17,
       "id": "met-1-18",
@@ -1166,14 +1166,14 @@
       "metric": "topk_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.011904761904761904,
+      "reference_value": 0.011904762,
       "seed": 710666,
       "spec": {
         "k": 4,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.011904761904761904,
+      "streaming_value": 0.011904762,
       "vocab_size": 101
     },
     {
@@ -1252,7 +1252,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.03773584905660377,
+      "compact_value": 0.037735849,
       "error": null,
       "examples": 18,
       "id": "met-1-22",
@@ -1262,21 +1262,21 @@
       "metric": "topk_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.03773584905660377,
+      "reference_value": 0.037735849,
       "seed": 710814,
       "spec": {
         "k": 4,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.03773584905660377,
+      "streaming_value": 0.037735849,
       "vocab_size": 67
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.05555555555555555,
+      "compact_value": 0.055555556,
       "error": null,
       "examples": 28,
       "id": "met-1-23",
@@ -1286,14 +1286,14 @@
       "metric": "topk_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.05555555555555555,
+      "reference_value": 0.055555556,
       "seed": 710851,
       "spec": {
         "k": 5,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.05555555555555555,
+      "streaming_value": 0.055555556,
       "vocab_size": 101
     },
     {
@@ -1348,7 +1348,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.10989010989010989,
+      "compact_value": 0.10989011,
       "error": null,
       "examples": 19,
       "id": "met-1-26",
@@ -1358,21 +1358,21 @@
       "metric": "topk_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.10989010989010989,
+      "reference_value": 0.10989011,
       "seed": 710962,
       "spec": {
         "k": 4,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.10989010989010989,
+      "streaming_value": 0.10989011,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.07518796992481203,
+      "compact_value": 0.07518797,
       "error": null,
       "examples": 26,
       "id": "met-1-27",
@@ -1382,14 +1382,14 @@
       "metric": "topk_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.07518796992481203,
+      "reference_value": 0.07518797,
       "seed": 710999,
       "spec": {
         "k": 5,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.07518796992481203,
+      "streaming_value": 0.07518797,
       "vocab_size": 67
     },
     {
@@ -1420,7 +1420,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.05128205128205128,
+      "compact_value": 0.051282051,
       "error": null,
       "examples": 12,
       "id": "met-1-29",
@@ -1430,21 +1430,21 @@
       "metric": "topk_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.05128205128205128,
+      "reference_value": 0.051282051,
       "seed": 711073,
       "spec": {
         "k": 3,
         "name": "topk_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.05128205128205128,
+      "streaming_value": 0.051282051,
       "vocab_size": 251
     },
     {
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.08333333333333333,
+      "compact_value": 0.083333333,
       "error": null,
       "examples": 4,
       "id": "met-2-00",
@@ -1454,13 +1454,13 @@
       "metric": "token_accuracy",
       "num_batches": 2,
       "passed": true,
-      "reference_value": 0.08333333333333333,
+      "reference_value": 0.083333333,
       "seed": 720000,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.08333333333333333,
+      "streaming_value": 0.083333333,
       "vocab_size": 23
     },
     {
@@ -1490,7 +1490,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.013157894736842105,
+      "compact_value": 0.013157895,
       "error": null,
       "examples": 19,
       "id": "met-2-02",
@@ -1500,13 +1500,13 @@
       "metric": "token_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.013157894736842105,
+      "reference_value": 0.013157895,
       "seed": 720074,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.013157894736842105,
+      "streaming_value": 0.013157895,
       "vocab_size": 67
     },
     {
@@ -1536,7 +1536,7 @@
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.027777777777777776,
+      "compact_value": 0.027777778,
       "error": null,
       "examples": 6,
       "id": "met-2-04",
@@ -1546,20 +1546,20 @@
       "metric": "token_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.027777777777777776,
+      "reference_value": 0.027777778,
       "seed": 720148,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.027777777777777776,
+      "streaming_value": 0.027777778,
       "vocab_size": 251
     },
     {
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.012345679012345678,
+      "compact_value": 0.012345679,
       "error": null,
       "examples": 9,
       "id": "met-2-05",
@@ -1569,20 +1569,20 @@
       "metric": "token_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.012345679012345678,
+      "reference_value": 0.012345679,
       "seed": 720185,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.012345679012345678,
+      "streaming_value": 0.012345679,
       "vocab_size": 23
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.008403361344537815,
+      "compact_value": 0.008403361,
       "error": null,
       "examples": 17,
       "id": "met-2-06",
@@ -1592,20 +1592,20 @@
       "metric": "token_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.008403361344537815,
+      "reference_value": 0.008403361,
       "seed": 720222,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.008403361344537815,
+      "streaming_value": 0.008403361,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.024691358024691357,
+      "compact_value": 0.024691358,
       "error": null,
       "examples": 27,
       "id": "met-2-07",
@@ -1615,13 +1615,13 @@
       "metric": "token_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.024691358024691357,
+      "reference_value": 0.024691358,
       "seed": 720259,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.024691358024691357,
+      "streaming_value": 0.024691358,
       "vocab_size": 67
     },
     {
@@ -1651,7 +1651,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.03333333333333333,
+      "compact_value": 0.033333333,
       "error": null,
       "examples": 10,
       "id": "met-2-09",
@@ -1661,20 +1661,20 @@
       "metric": "token_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.03333333333333333,
+      "reference_value": 0.033333333,
       "seed": 720333,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.03333333333333333,
+      "streaming_value": 0.033333333,
       "vocab_size": 251
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.05208333333333333,
+      "compact_value": 0.052083333,
       "error": null,
       "examples": 16,
       "id": "met-2-10",
@@ -1684,20 +1684,20 @@
       "metric": "token_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.05208333333333333,
+      "reference_value": 0.052083333,
       "seed": 720370,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.05208333333333333,
+      "streaming_value": 0.052083333,
       "vocab_size": 23
     },
     {
-      "abs_error": 1.3877787807814457e-17,
+      "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.08367346938775509,
+      "compact_value": 0.083673469,
       "error": null,
       "examples": 28,
       "id": "met-2-11",
@@ -1707,13 +1707,13 @@
       "metric": "token_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.08367346938775509,
+      "reference_value": 0.083673469,
       "seed": 720407,
       "spec": {
         "name": "token_accuracy"
       },
-      "streaming_error": 1.3877787807814457e-17,
-      "streaming_value": 0.0836734693877551,
+      "streaming_error": 0.0,
+      "streaming_value": 0.083673469,
       "vocab_size": 37
     },
     {
@@ -1743,7 +1743,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.018181818181818184,
+      "compact_value": 0.018181818,
       "error": null,
       "examples": 11,
       "id": "met-2-13",
@@ -1753,13 +1753,13 @@
       "metric": "token_accuracy",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 0.018181818181818184,
+      "reference_value": 0.018181818,
       "seed": 720481,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.018181818181818184,
+      "streaming_value": 0.018181818,
       "vocab_size": 101
     },
     {
@@ -1789,7 +1789,7 @@
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.027999999999999997,
+      "compact_value": 0.028,
       "error": null,
       "examples": 25,
       "id": "met-2-15",
@@ -1799,13 +1799,13 @@
       "metric": "token_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.027999999999999997,
+      "reference_value": 0.028,
       "seed": 720555,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.027999999999999997,
+      "streaming_value": 0.028,
       "vocab_size": 23
     },
     {
@@ -1858,7 +1858,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.023529411764705882,
+      "compact_value": 0.023529412,
       "error": null,
       "examples": 17,
       "id": "met-2-18",
@@ -1868,13 +1868,13 @@
       "metric": "token_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.023529411764705882,
+      "reference_value": 0.023529412,
       "seed": 720666,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.023529411764705882,
+      "streaming_value": 0.023529412,
       "vocab_size": 101
     },
     {
@@ -1904,7 +1904,7 @@
       "abs_error": 0.0,
       "batch_size": 2,
       "compact_error": 0.0,
-      "compact_value": 0.041666666666666664,
+      "compact_value": 0.041666667,
       "error": null,
       "examples": 4,
       "id": "met-2-20",
@@ -1914,13 +1914,13 @@
       "metric": "token_accuracy",
       "num_batches": 2,
       "passed": true,
-      "reference_value": 0.041666666666666664,
+      "reference_value": 0.041666667,
       "seed": 720740,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.041666666666666664,
+      "streaming_value": 0.041666667,
       "vocab_size": 23
     },
     {
@@ -1950,7 +1950,7 @@
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.027777777777777776,
+      "compact_value": 0.027777778,
       "error": null,
       "examples": 18,
       "id": "met-2-22",
@@ -1960,20 +1960,20 @@
       "metric": "token_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.027777777777777776,
+      "reference_value": 0.027777778,
       "seed": 720814,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.027777777777777776,
+      "streaming_value": 0.027777778,
       "vocab_size": 67
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.0071428571428571435,
+      "compact_value": 0.007142857,
       "error": null,
       "examples": 28,
       "id": "met-2-23",
@@ -1983,13 +1983,13 @@
       "metric": "token_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.0071428571428571435,
+      "reference_value": 0.007142857,
       "seed": 720851,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.0071428571428571435,
+      "streaming_value": 0.007142857,
       "vocab_size": 101
     },
     {
@@ -2019,7 +2019,7 @@
       "abs_error": 0.0,
       "batch_size": 3,
       "compact_error": 0.0,
-      "compact_value": 0.05555555555555555,
+      "compact_value": 0.055555556,
       "error": null,
       "examples": 9,
       "id": "met-2-25",
@@ -2029,20 +2029,20 @@
       "metric": "token_accuracy",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 0.05555555555555555,
+      "reference_value": 0.055555556,
       "seed": 720925,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.05555555555555555,
+      "streaming_value": 0.055555556,
       "vocab_size": 23
     },
     {
       "abs_error": 0.0,
       "batch_size": 4,
       "compact_error": 0.0,
-      "compact_value": 0.014097744360902255,
+      "compact_value": 0.014097744,
       "error": null,
       "examples": 19,
       "id": "met-2-26",
@@ -2052,20 +2052,20 @@
       "metric": "token_accuracy",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 0.014097744360902255,
+      "reference_value": 0.014097744,
       "seed": 720962,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.014097744360902255,
+      "streaming_value": 0.014097744,
       "vocab_size": 37
     },
     {
       "abs_error": 0.0,
       "batch_size": 5,
       "compact_error": 0.0,
-      "compact_value": 0.007692307692307693,
+      "compact_value": 0.007692308,
       "error": null,
       "examples": 26,
       "id": "met-2-27",
@@ -2075,13 +2075,13 @@
       "metric": "token_accuracy",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 0.007692307692307693,
+      "reference_value": 0.007692308,
       "seed": 720999,
       "spec": {
         "name": "token_accuracy"
       },
       "streaming_error": 0.0,
-      "streaming_value": 0.007692307692307693,
+      "streaming_value": 0.007692308,
       "vocab_size": 67
     },
     {
@@ -2131,10 +2131,10 @@
       "vocab_size": 251
     },
     {
-      "abs_error": 7.094111520444812e-09,
+      "abs_error": 7e-09,
       "batch_size": 2,
-      "compact_error": 7.094111520444812e-09,
-      "compact_value": 3.967746543884277,
+      "compact_error": 7e-09,
+      "compact_value": 3.967746544,
       "error": null,
       "examples": 4,
       "id": "met-3-00",
@@ -2144,20 +2144,20 @@
       "metric": "token_nll",
       "num_batches": 2,
       "passed": true,
-      "reference_value": 3.9677465509783887,
+      "reference_value": 3.967746551,
       "seed": 730000,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 7.094111520444812e-09,
-      "streaming_value": 3.967746543884277,
+      "streaming_error": 7e-09,
+      "streaming_value": 3.967746544,
       "vocab_size": 23
     },
     {
-      "abs_error": 1.8023879277961896e-08,
+      "abs_error": 1.8e-08,
       "batch_size": 3,
-      "compact_error": 1.8023879277961896e-08,
-      "compact_value": 4.110503950634518,
+      "compact_error": 1.8e-08,
+      "compact_value": 4.110503951,
       "error": null,
       "examples": 11,
       "id": "met-3-01",
@@ -2167,20 +2167,20 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 4.1105039686583975,
+      "reference_value": 4.110503969,
       "seed": 730037,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.8023879277961896e-08,
-      "streaming_value": 4.110503950634518,
+      "streaming_error": 1.8e-08,
+      "streaming_value": 4.110503951,
       "vocab_size": 37
     },
     {
-      "abs_error": 1.4683200433296406e-08,
+      "abs_error": 1.5e-08,
       "batch_size": 4,
-      "compact_error": 1.4683200433296406e-08,
-      "compact_value": 4.567570427568947,
+      "compact_error": 1.5e-08,
+      "compact_value": 4.567570428,
       "error": null,
       "examples": 19,
       "id": "met-3-02",
@@ -2190,20 +2190,20 @@
       "metric": "token_nll",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 4.567570412885747,
+      "reference_value": 4.567570413,
       "seed": 730074,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.4683200433296406e-08,
-      "streaming_value": 4.567570427568947,
+      "streaming_error": 1.5e-08,
+      "streaming_value": 4.567570428,
       "vocab_size": 67
     },
     {
-      "abs_error": 2.5826672356288327e-08,
+      "abs_error": 2.6e-08,
       "batch_size": 5,
-      "compact_error": 2.5826672356288327e-08,
-      "compact_value": 5.089970539013545,
+      "compact_error": 2.6e-08,
+      "compact_value": 5.089970539,
       "error": null,
       "examples": 26,
       "id": "met-3-03",
@@ -2213,20 +2213,20 @@
       "metric": "token_nll",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 5.089970564840217,
+      "reference_value": 5.089970565,
       "seed": 730111,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 2.5826672356288327e-08,
-      "streaming_value": 5.089970539013545,
+      "streaming_error": 2.6e-08,
+      "streaming_value": 5.089970539,
       "vocab_size": 101
     },
     {
-      "abs_error": 1.959568241005627e-08,
+      "abs_error": 2e-08,
       "batch_size": 2,
-      "compact_error": 1.959568241005627e-08,
-      "compact_value": 6.3603263854980465,
+      "compact_error": 2e-08,
+      "compact_value": 6.360326385,
       "error": null,
       "examples": 6,
       "id": "met-3-04",
@@ -2236,20 +2236,20 @@
       "metric": "token_nll",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 6.360326405093729,
+      "reference_value": 6.360326405,
       "seed": 730148,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.959568241005627e-08,
-      "streaming_value": 6.3603263854980465,
+      "streaming_error": 2e-08,
+      "streaming_value": 6.360326385,
       "vocab_size": 251
     },
     {
-      "abs_error": 2.4484604121965958e-08,
+      "abs_error": 2.4e-08,
       "batch_size": 3,
-      "compact_error": 2.4484604121965958e-08,
-      "compact_value": 3.7829378144494417,
+      "compact_error": 2.4e-08,
+      "compact_value": 3.782937814,
       "error": null,
       "examples": 9,
       "id": "met-3-05",
@@ -2259,20 +2259,20 @@
       "metric": "token_nll",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 3.782937838934046,
+      "reference_value": 3.782937839,
       "seed": 730185,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 2.4484604121965958e-08,
-      "streaming_value": 3.7829378144494417,
+      "streaming_error": 2.4e-08,
+      "streaming_value": 3.782937814,
       "vocab_size": 23
     },
     {
-      "abs_error": 6.029896582049332e-09,
+      "abs_error": 6e-09,
       "batch_size": 4,
-      "compact_error": 6.029896582049332e-09,
-      "compact_value": 4.077818822379064,
+      "compact_error": 6e-09,
+      "compact_value": 4.077818822,
       "error": null,
       "examples": 17,
       "id": "met-3-06",
@@ -2282,20 +2282,20 @@
       "metric": "token_nll",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 4.077818828408961,
+      "reference_value": 4.077818828,
       "seed": 730222,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 6.029896582049332e-09,
-      "streaming_value": 4.077818822379064,
+      "streaming_error": 6e-09,
+      "streaming_value": 4.077818822,
       "vocab_size": 37
     },
     {
-      "abs_error": 1.024796603132927e-08,
+      "abs_error": 1e-08,
       "batch_size": 5,
-      "compact_error": 1.024796603132927e-08,
-      "compact_value": 4.592201863249687,
+      "compact_error": 1e-08,
+      "compact_value": 4.592201863,
       "error": null,
       "examples": 27,
       "id": "met-3-07",
@@ -2305,20 +2305,20 @@
       "metric": "token_nll",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 4.592201853001721,
+      "reference_value": 4.592201853,
       "seed": 730259,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.024796603132927e-08,
-      "streaming_value": 4.592201863249687,
+      "streaming_error": 1e-08,
+      "streaming_value": 4.592201863,
       "vocab_size": 67
     },
     {
-      "abs_error": 1.6387522450145298e-08,
+      "abs_error": 1.6e-08,
       "batch_size": 2,
-      "compact_error": 1.6387522450145298e-08,
-      "compact_value": 5.2147595683733625,
+      "compact_error": 1.6e-08,
+      "compact_value": 5.214759568,
       "error": null,
       "examples": 7,
       "id": "met-3-08",
@@ -2328,20 +2328,20 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 5.214759584760885,
+      "reference_value": 5.214759585,
       "seed": 730296,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.6387522450145298e-08,
-      "streaming_value": 5.2147595683733625,
+      "streaming_error": 1.6e-08,
+      "streaming_value": 5.214759568,
       "vocab_size": 101
     },
     {
-      "abs_error": 2.733332227222718e-08,
+      "abs_error": 2.7e-08,
       "batch_size": 3,
-      "compact_error": 2.733332227222718e-08,
-      "compact_value": 5.932985879756786,
+      "compact_error": 2.7e-08,
+      "compact_value": 5.93298588,
       "error": null,
       "examples": 10,
       "id": "met-3-09",
@@ -2351,20 +2351,20 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 5.932985852423464,
+      "reference_value": 5.932985852,
       "seed": 730333,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 2.733332227222718e-08,
-      "streaming_value": 5.932985879756786,
+      "streaming_error": 2.7e-08,
+      "streaming_value": 5.93298588,
       "vocab_size": 251
     },
     {
-      "abs_error": 2.837010626421943e-09,
+      "abs_error": 3e-09,
       "batch_size": 4,
-      "compact_error": 2.837010626421943e-09,
-      "compact_value": 3.5612424744500055,
+      "compact_error": 3e-09,
+      "compact_value": 3.561242474,
       "error": null,
       "examples": 16,
       "id": "met-3-10",
@@ -2374,20 +2374,20 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 3.561242471612995,
+      "reference_value": 3.561242472,
       "seed": 730370,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 2.837010626421943e-09,
-      "streaming_value": 3.5612424744500055,
+      "streaming_error": 3e-09,
+      "streaming_value": 3.561242474,
       "vocab_size": 23
     },
     {
-      "abs_error": 7.11393211005884e-09,
+      "abs_error": 7e-09,
       "batch_size": 5,
-      "compact_error": 7.11393211005884e-09,
-      "compact_value": 3.980414856464491,
+      "compact_error": 7e-09,
+      "compact_value": 3.980414856,
       "error": null,
       "examples": 28,
       "id": "met-3-11",
@@ -2397,20 +2397,20 @@
       "metric": "token_nll",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 3.980414863578423,
+      "reference_value": 3.980414864,
       "seed": 730407,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 7.11393211005884e-09,
-      "streaming_value": 3.980414856464491,
+      "streaming_error": 7e-09,
+      "streaming_value": 3.980414856,
       "vocab_size": 37
     },
     {
-      "abs_error": 1.1225818496995998e-08,
+      "abs_error": 1.1e-08,
       "batch_size": 2,
-      "compact_error": 1.1225818496995998e-08,
-      "compact_value": 4.769565571438182,
+      "compact_error": 1.1e-08,
+      "compact_value": 4.769565571,
       "error": null,
       "examples": 5,
       "id": "met-3-12",
@@ -2420,20 +2420,20 @@
       "metric": "token_nll",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 4.769565582664001,
+      "reference_value": 4.769565583,
       "seed": 730444,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.1225818496995998e-08,
-      "streaming_value": 4.769565571438182,
+      "streaming_error": 1.1e-08,
+      "streaming_value": 4.769565571,
       "vocab_size": 67
     },
     {
-      "abs_error": 1.1127828436485743e-08,
+      "abs_error": 1.1e-08,
       "batch_size": 3,
-      "compact_error": 1.1127828436485743e-08,
-      "compact_value": 5.271047342907298,
+      "compact_error": 1.1e-08,
+      "compact_value": 5.271047343,
       "error": null,
       "examples": 11,
       "id": "met-3-13",
@@ -2443,20 +2443,20 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 5.271047354035127,
+      "reference_value": 5.271047354,
       "seed": 730481,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.1127828436485743e-08,
-      "streaming_value": 5.271047342907298,
+      "streaming_error": 1.1e-08,
+      "streaming_value": 5.271047343,
       "vocab_size": 101
     },
     {
-      "abs_error": 5.531265223623905e-09,
+      "abs_error": 6e-09,
       "batch_size": 4,
-      "compact_error": 5.531265223623905e-09,
-      "compact_value": 5.94697152484547,
+      "compact_error": 6e-09,
+      "compact_value": 5.946971525,
       "error": null,
       "examples": 19,
       "id": "met-3-14",
@@ -2466,20 +2466,20 @@
       "metric": "token_nll",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 5.946971530376735,
+      "reference_value": 5.94697153,
       "seed": 730518,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 5.531265223623905e-09,
-      "streaming_value": 5.94697152484547,
+      "streaming_error": 6e-09,
+      "streaming_value": 5.946971525,
       "vocab_size": 251
     },
     {
-      "abs_error": 2.246382679871317e-08,
+      "abs_error": 2.2e-08,
       "batch_size": 5,
-      "compact_error": 2.246382679871317e-08,
-      "compact_value": 3.593569854637245,
+      "compact_error": 2.2e-08,
+      "compact_value": 3.593569855,
       "error": null,
       "examples": 25,
       "id": "met-3-15",
@@ -2489,20 +2489,20 @@
       "metric": "token_nll",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 3.593569877101072,
+      "reference_value": 3.593569877,
       "seed": 730555,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 2.246382679871317e-08,
-      "streaming_value": 3.593569854637245,
+      "streaming_error": 2.2e-08,
+      "streaming_value": 3.593569855,
       "vocab_size": 23
     },
     {
-      "abs_error": 9.352272734020062e-09,
+      "abs_error": 9e-09,
       "batch_size": 2,
-      "compact_error": 9.352272734020062e-09,
-      "compact_value": 3.9040699730748716,
+      "compact_error": 9e-09,
+      "compact_value": 3.904069973,
       "error": null,
       "examples": 6,
       "id": "met-3-16",
@@ -2512,20 +2512,20 @@
       "metric": "token_nll",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 3.904069963722599,
+      "reference_value": 3.904069964,
       "seed": 730592,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 9.352272734020062e-09,
-      "streaming_value": 3.9040699730748716,
+      "streaming_error": 9e-09,
+      "streaming_value": 3.904069973,
       "vocab_size": 37
     },
     {
-      "abs_error": 7.0332042412246665e-09,
+      "abs_error": 7e-09,
       "batch_size": 3,
-      "compact_error": 7.0332042412246665e-09,
-      "compact_value": 4.801339083529533,
+      "compact_error": 7e-09,
+      "compact_value": 4.801339084,
       "error": null,
       "examples": 12,
       "id": "met-3-17",
@@ -2535,20 +2535,20 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 4.801339090562737,
+      "reference_value": 4.801339091,
       "seed": 730629,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 7.0332042412246665e-09,
-      "streaming_value": 4.801339083529533,
+      "streaming_error": 7e-09,
+      "streaming_value": 4.801339084,
       "vocab_size": 67
     },
     {
-      "abs_error": 5.39302025259758e-09,
+      "abs_error": 5e-09,
       "batch_size": 4,
-      "compact_error": 5.39302025259758e-09,
-      "compact_value": 4.950237886722271,
+      "compact_error": 5e-09,
+      "compact_value": 4.950237887,
       "error": null,
       "examples": 17,
       "id": "met-3-18",
@@ -2558,20 +2558,20 @@
       "metric": "token_nll",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 4.950237881329251,
+      "reference_value": 4.950237881,
       "seed": 730666,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 5.39302025259758e-09,
-      "streaming_value": 4.950237886722271,
+      "streaming_error": 5e-09,
+      "streaming_value": 4.950237887,
       "vocab_size": 101
     },
     {
-      "abs_error": 2.23396057208447e-09,
+      "abs_error": 2e-09,
       "batch_size": 5,
-      "compact_error": 2.23396057208447e-09,
-      "compact_value": 5.982183424772415,
+      "compact_error": 2e-09,
+      "compact_value": 5.982183425,
       "error": null,
       "examples": 27,
       "id": "met-3-19",
@@ -2581,20 +2581,20 @@
       "metric": "token_nll",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 5.982183427006375,
+      "reference_value": 5.982183427,
       "seed": 730703,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 2.23396057208447e-09,
-      "streaming_value": 5.982183424772415,
+      "streaming_error": 2e-09,
+      "streaming_value": 5.982183425,
       "vocab_size": 251
     },
     {
-      "abs_error": 5.840310457472242e-10,
+      "abs_error": 1e-09,
       "batch_size": 2,
-      "compact_error": 5.840310457472242e-10,
-      "compact_value": 3.4171230326528135,
+      "compact_error": 1e-09,
+      "compact_value": 3.417123033,
       "error": null,
       "examples": 4,
       "id": "met-3-20",
@@ -2604,20 +2604,20 @@
       "metric": "token_nll",
       "num_batches": 2,
       "passed": true,
-      "reference_value": 3.4171230332368445,
+      "reference_value": 3.417123033,
       "seed": 730740,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 5.840310457472242e-10,
-      "streaming_value": 3.4171230326528135,
+      "streaming_error": 1e-09,
+      "streaming_value": 3.417123033,
       "vocab_size": 23
     },
     {
-      "abs_error": 3.816865490335886e-09,
+      "abs_error": 4e-09,
       "batch_size": 3,
-      "compact_error": 3.816865490335886e-09,
-      "compact_value": 3.992888650894165,
+      "compact_error": 4e-09,
+      "compact_value": 3.992888651,
       "error": null,
       "examples": 10,
       "id": "met-3-21",
@@ -2627,20 +2627,20 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 3.9928886547110305,
+      "reference_value": 3.992888655,
       "seed": 730777,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 3.816865490335886e-09,
-      "streaming_value": 3.992888650894165,
+      "streaming_error": 4e-09,
+      "streaming_value": 3.992888651,
       "vocab_size": 37
     },
     {
-      "abs_error": 1.2390514392279783e-08,
+      "abs_error": 1.2e-08,
       "batch_size": 4,
-      "compact_error": 1.2390514392279783e-08,
-      "compact_value": 4.636978140244117,
+      "compact_error": 1.2e-08,
+      "compact_value": 4.63697814,
       "error": null,
       "examples": 18,
       "id": "met-3-22",
@@ -2650,20 +2650,20 @@
       "metric": "token_nll",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 4.636978152634631,
+      "reference_value": 4.636978153,
       "seed": 730814,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.2390514392279783e-08,
-      "streaming_value": 4.636978140244117,
+      "streaming_error": 1.2e-08,
+      "streaming_value": 4.63697814,
       "vocab_size": 67
     },
     {
-      "abs_error": 1.3884640104322443e-08,
+      "abs_error": 1.4e-08,
       "batch_size": 5,
-      "compact_error": 1.3884640104322443e-08,
-      "compact_value": 5.048523507937037,
+      "compact_error": 1.4e-08,
+      "compact_value": 5.048523508,
       "error": null,
       "examples": 28,
       "id": "met-3-23",
@@ -2673,20 +2673,20 @@
       "metric": "token_nll",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 5.048523494052397,
+      "reference_value": 5.048523494,
       "seed": 730851,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.3884640104322443e-08,
-      "streaming_value": 5.048523507937037,
+      "streaming_error": 1.4e-08,
+      "streaming_value": 5.048523508,
       "vocab_size": 101
     },
     {
-      "abs_error": 4.1885370727356985e-08,
+      "abs_error": 4.2e-08,
       "batch_size": 2,
-      "compact_error": 4.1885370727356985e-08,
-      "compact_value": 6.193564723519718,
+      "compact_error": 4.2e-08,
+      "compact_value": 6.193564724,
       "error": null,
       "examples": 5,
       "id": "met-3-24",
@@ -2696,20 +2696,20 @@
       "metric": "token_nll",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 6.1935646816343475,
+      "reference_value": 6.193564682,
       "seed": 730888,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 4.1885370727356985e-08,
-      "streaming_value": 6.193564723519718,
+      "streaming_error": 4.2e-08,
+      "streaming_value": 6.193564724,
       "vocab_size": 251
     },
     {
-      "abs_error": 8.32677349293931e-09,
+      "abs_error": 8e-09,
       "batch_size": 3,
-      "compact_error": 8.32677349293931e-09,
-      "compact_value": 3.4760971069335938,
+      "compact_error": 8e-09,
+      "compact_value": 3.476097107,
       "error": null,
       "examples": 9,
       "id": "met-3-25",
@@ -2719,20 +2719,20 @@
       "metric": "token_nll",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 3.4760971152603672,
+      "reference_value": 3.476097115,
       "seed": 730925,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 8.32677349293931e-09,
-      "streaming_value": 3.4760971069335938,
+      "streaming_error": 8e-09,
+      "streaming_value": 3.476097107,
       "vocab_size": 23
     },
     {
-      "abs_error": 1.2431678797497625e-08,
+      "abs_error": 1.2e-08,
       "batch_size": 4,
-      "compact_error": 1.2431678797497625e-08,
-      "compact_value": 4.035125329380944,
+      "compact_error": 1.2e-08,
+      "compact_value": 4.035125329,
       "error": null,
       "examples": 19,
       "id": "met-3-26",
@@ -2742,20 +2742,20 @@
       "metric": "token_nll",
       "num_batches": 5,
       "passed": true,
-      "reference_value": 4.0351253418126225,
+      "reference_value": 4.035125342,
       "seed": 730962,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 1.2431678797497625e-08,
-      "streaming_value": 4.035125329380944,
+      "streaming_error": 1.2e-08,
+      "streaming_value": 4.035125329,
       "vocab_size": 37
     },
     {
-      "abs_error": 5.509685152560451e-09,
+      "abs_error": 6e-09,
       "batch_size": 5,
-      "compact_error": 5.509685152560451e-09,
-      "compact_value": 4.85764550987412,
+      "compact_error": 6e-09,
+      "compact_value": 4.85764551,
       "error": null,
       "examples": 26,
       "id": "met-3-27",
@@ -2765,20 +2765,20 @@
       "metric": "token_nll",
       "num_batches": 6,
       "passed": true,
-      "reference_value": 4.857645504364434,
+      "reference_value": 4.857645504,
       "seed": 730999,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 5.509685152560451e-09,
-      "streaming_value": 4.85764550987412,
+      "streaming_error": 6e-09,
+      "streaming_value": 4.85764551,
       "vocab_size": 67
     },
     {
-      "abs_error": 6.001756247542289e-08,
+      "abs_error": 6e-08,
       "batch_size": 2,
-      "compact_error": 6.001756247542289e-08,
-      "compact_value": 5.3244388383977554,
+      "compact_error": 6e-08,
+      "compact_value": 5.324438838,
       "error": null,
       "examples": 6,
       "id": "met-3-28",
@@ -2788,20 +2788,20 @@
       "metric": "token_nll",
       "num_batches": 3,
       "passed": true,
-      "reference_value": 5.324438778380193,
+      "reference_value": 5.324438778,
       "seed": 731036,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 6.001756247542289e-08,
-      "streaming_value": 5.3244388383977554,
+      "streaming_error": 6e-08,
+      "streaming_value": 5.324438838,
       "vocab_size": 101
     },
     {
-      "abs_error": 6.416526865393735e-09,
+      "abs_error": 6e-09,
       "batch_size": 3,
-      "compact_error": 6.416526865393735e-09,
-      "compact_value": 5.85029600648319,
+      "compact_error": 6e-09,
+      "compact_value": 5.850296006,
       "error": null,
       "examples": 12,
       "id": "met-3-29",
@@ -2811,13 +2811,13 @@
       "metric": "token_nll",
       "num_batches": 4,
       "passed": true,
-      "reference_value": 5.850296000066663,
+      "reference_value": 5.850296,
       "seed": 731073,
       "spec": {
         "name": "token_nll"
       },
-      "streaming_error": 6.416526865393735e-09,
-      "streaming_value": 5.85029600648319,
+      "streaming_error": 6e-09,
+      "streaming_value": 5.850296006,
       "vocab_size": 251
     }
   ],

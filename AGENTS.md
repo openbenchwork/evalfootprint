@@ -43,7 +43,7 @@ uv build
 
 S1 reference 160,412,101,920 bytes (149.395 GiB) exact. S2 160/160 real-container
 cases, 349 boundaries, 0 mismatches. S3 120/120 metric cases (30 per metric),
-max abs error 6.002e-8, 0 failed. S4 40/40 large-vocab cases reduced >=95%
+max abs error 6.0e-8, 0 failed. S4 40/40 large-vocab cases reduced >=95%
 (min reduction 0.999761, median 0.999938; max baseline 407,854,080 B -> 13,200 B).
 S5 30/30 unsupported metrics abstained, 0 unsafe. K1–K3 clear; scope
 prediction_storage_only. CI main/tag run IDs tracked in workspace ledger after

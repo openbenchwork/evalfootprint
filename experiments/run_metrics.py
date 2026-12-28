@@ -31,6 +31,15 @@ METRICS = ["top1_accuracy", "topk_accuracy", "token_accuracy", "token_nll"]
 VOCABS = [23, 37, 67, 101, 251]
 
 
+def _report_float(value: float) -> float:
+    """Round reporting-only floats so reports are byte-identical across CPUs.
+
+    Low-order float64 differences (~1e-16) can occur in log-softmax reductions
+    on different CPUs; 9 decimal places is far below the 1e-6 gate tolerance.
+    """
+    return round(float(value), 9)
+
+
 def _spec_for(metric: str, case_idx: int) -> dict:
     if metric == "topk_accuracy":
         return {"name": "topk_accuracy", "k": 2 + (case_idx % 4)}
@@ -149,18 +158,18 @@ def main() -> int:
                 if abs(compact_check - compact_value) > 1e-12:
                     raise RuntimeError("compute_metrics disagrees with compact_metric")
                 stream_value = float(streaming.compute())
-                compact_error = abs(compact_value - ref_value)
-                streaming_error = abs(stream_value - ref_value)
-                abs_error = max(compact_error, streaming_error)
+                compact_error = _report_float(abs(compact_value - ref_value))
+                streaming_error = _report_float(abs(stream_value - ref_value))
+                abs_error = _report_float(max(compact_error, streaming_error))
                 passed = bool(abs_error <= TOLERANCE)
                 row.update(
                     {
-                        "reference_value": float(ref_value),
-                        "compact_value": float(compact_value),
-                        "streaming_value": float(stream_value),
-                        "compact_error": float(compact_error),
-                        "streaming_error": float(streaming_error),
-                        "abs_error": float(abs_error),
+                        "reference_value": _report_float(ref_value),
+                        "compact_value": _report_float(compact_value),
+                        "streaming_value": _report_float(stream_value),
+                        "compact_error": compact_error,
+                        "streaming_error": streaming_error,
+                        "abs_error": abs_error,
                         "passed": passed,
                     }
                 )

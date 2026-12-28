@@ -10,16 +10,16 @@ Long training runs can finish and then fail during their first evaluation becaus
 
 Pre-registered criteria in [`GATE.md`](GATE.md) were copied verbatim from `proposals/batch-11-codex.md` (§1 EvalFootprint) before implementation; [`gate.lock.json`](gate.lock.json) pins thresholds, counts, seeds, and scope. Checked-in reports are generated from real Transformers 5.10.1 / PyTorch 2.9.1 CPU executions; [`gate-report.json`](gate-report.json) and [`reports/gate.json`](reports/gate.json) contain identical results:
 
-- `gate_passed=true`, `all_success_passed=true`, `kill_triggered=false`, `scope="prediction_storage_only"`, `result_sha256=a9a2844f…da82c`.
+- `gate_passed=true`, `all_success_passed=true`, `kill_triggered=false`, `scope="prediction_storage_only"`, `result_sha256=3090f435…9bfc0`.
 
 | Criterion | Requirement | Observed |
 |---|---|---|
 | S1 | Reproduce the published `(22162,36,50265)` float32 allocation exactly (`reference_bytes == 160412101920`) | **160,412,101,920 bytes** (149.395 GiB) computed as `22162 × 36 × 50265 × 4` float32 bytes; exact match. |
 | S2 | Match retained prediction bytes at every observed accumulation boundary across 160 small real-container executions (`retention.boundary_mismatches == 0`, `retention.cases == 160`) | **160/160** real `EvalLoopContainer` runs matched at all **349** boundaries, **0 mismatches**, 0 errors. Coverage: 80 concat / 80 list mode; 54 float32 / 53 float16 / 53 bfloat16 batches; accumulation `None` (33), 1 (33), 2 (33), 3 (31), 4 (30); 80 full-logit + 20 each compact top1/topk/token-acc/token-NLL layouts; variable lengths and incomplete final batches. |
-| S3 | Verify all four supported reductions across 120 seeded metric cases, including padding and incomplete final batches (`metrics.max_abs_error <= 0.000001`, `metrics.failed == 0`) | **120/120** cases passed (30 per metric), **0 failed**; max absolute error **6.002e-8** vs full-logit reference. Per metric: `top1_accuracy` 0.0, `topk_accuracy` 0.0, `token_accuracy` 1.39e-17, `token_nll` 6.002e-8. Every case uses padded labels (`-100`) and 24/30 cases per metric have incomplete final batches. |
+| S3 | Verify all four supported reductions across 120 seeded metric cases, including padding and incomplete final batches (`metrics.max_abs_error <= 0.000001`, `metrics.failed == 0`) | **120/120** cases passed (30 per metric), **0 failed**; max absolute error **6.0e-8** vs full-logit reference. Per metric: `top1_accuracy` 0.0, `topk_accuracy` 0.0, `token_accuracy` 0.0, `token_nll` 6.0e-8. Every case uses padded labels (`-100`) and 24/30 cases per metric have incomplete final batches. |
 | S4 | Reduce retained prediction storage by at least 95% in 40 predefined large-vocabulary scenarios (`optimization.cases_reduced_95pct == 40`) | **40/40** scenarios reduced ≥95%: min reduction **0.999761** (99.976%), median **0.999938**; largest baseline retained **407,854,080 B** reduced to **13,200 B**; vocabularies 32,000 / 50,257 / 65,536 / 128,256 across all four metrics, three dtypes, concat modes, and accumulation schedules. |
 | S5 | Abstain on 30 unsupported arbitrary metric implementations (`unsupported.unsafe_recommendations == 0`) | **30/30** abstained, **0 unsafe recommendations** across lambdas, functions, callable objects, unknown metric names/strings, invalid `k`/`ignore_index`, extra option keys, and malformed specs. |
-| Kill K1 | Any supported optimization changes the metric beyond tolerance | clear: failed 0, max error 6.002e-8 ≤ 1e-6 |
+| Kill K1 | Any supported optimization changes the metric beyond tolerance | clear: failed 0, max error 6.0e-8 ≤ 1e-6 |
 | Kill K2 | Any reference execution has incorrect byte count | clear: reference 160,412,101,920 exact; 0 retention mismatches/errors |
 | Kill K3 | Claims beyond prediction storage / missing required scope | clear: all 5 reports + gate report have `scope="prediction_storage_only"` |
 
